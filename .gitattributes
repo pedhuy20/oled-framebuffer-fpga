@@ -1,0 +1,12 @@
+* text=auto
+*.vhd text eol=lf
+*.ino text eol=lf
+*.tcl text eol=lf
+*.bat text eol=crlf
+*.xdc text eol=lf
+*.bit binary
+*.ltx -text
+*.rpt -text
+*.pdf binary
+*.png binary
+*.svg text eol=lf

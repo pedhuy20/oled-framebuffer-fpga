@@ -1,0 +1,16 @@
+# Vivado and XSim workspaces
+.Xil/
+soc/project/
+sim/work/
+soc/build/
+*.jou
+*.log
+*.wdb
+*.str
+*.pb
+*.backup.*
+xsim.dir/
+# Local files
+.vscode/
+.DS_Store
+Thumbs.db
